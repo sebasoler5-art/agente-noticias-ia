@@ -5,7 +5,16 @@ Junta noticias de feeds RSS (sitios + canales de YouTube), le pide a un LLM
 (Groq primero, OpenRouter de respaldo) que elija las 3-5 mas importantes (con
 al menos un video/episodio si hay), escribe docs/news.json (contrato
 news_format.md) y manda el digest completo (con detalle y links) por Telegram.
+
+Modos:
+  python scripts/generate_news.py              pipeline completo con LLM gratuito (GitHub Actions)
+  python scripts/generate_news.py collect      solo junta candidatas -> candidates.json
+  python scripts/generate_news.py publish F    valida los items elegidos en F (JSON) contra
+                                               candidates.json, escribe news.json y manda Telegram
+Los modos collect/publish los usa la tarea programada de Claude Code (ver CLAUDE_TASK.md):
+Claude hace la eleccion y redaccion en lugar del LLM gratuito.
 """
+import argparse
 import calendar
 import html
 import json
@@ -56,6 +65,7 @@ SUMMARY_CHARS = 250
 ARTICLE_MAX_AGE = timedelta(hours=48)
 VIDEO_MAX_AGE = timedelta(days=7)  # los canales no publican todos los dias
 OUTPUT_PATH = os.path.join(os.path.dirname(__file__), "..", "docs", "news.json")
+CANDIDATES_PATH = os.path.join(os.path.dirname(__file__), "..", "candidates.json")
 ARG_TZ = timezone(timedelta(hours=-3))
 GROQ_MODEL = "openai/gpt-oss-120b"
 OPENROUTER_MODEL = "nvidia/nemotron-3-super-120b-a12b:free"
@@ -350,7 +360,44 @@ def notify_telegram(payload, items, candidates):
 
 
 # ---------------------------------------------------------------------------
-def main():
+def publish(items, candidates):
+    payload = build_output(items)
+    write_news_json(payload)
+    notify_telegram(payload, items, candidates)
+
+
+def cmd_collect(path):
+    candidates = collect_candidates()
+    print(f"[info] {len(candidates)} candidatas en total")
+    if len(candidates) < 3:
+        print("[error] muy pocas candidatas")
+        return 1
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(
+            {"collected_at": datetime.now(ARG_TZ).isoformat(timespec="seconds"),
+             "candidates": [dict(ref=i, **c) for i, c in enumerate(candidates)]},
+            f, ensure_ascii=False, indent=2,
+        )
+    print(f"[ok] candidatas escritas en {os.path.abspath(path)}")
+    return 0
+
+
+def cmd_publish(items_path, candidates_path):
+    with open(candidates_path, encoding="utf-8") as f:
+        candidates = json.load(f)["candidates"]
+    with open(items_path, encoding="utf-8") as f:
+        payload = json.load(f)
+    try:
+        items = validate_items(payload, candidates)
+    except ValueError as exc:
+        print(f"[error] items invalidos: {exc}")
+        return 1
+    print(f"[ok] {len(items)} items validos")
+    publish(items, candidates)
+    return 0
+
+
+def cmd_full():
     candidates = collect_candidates()
     print(f"[info] {len(candidates)} candidatas en total")
     if len(candidates) < 3:
@@ -380,10 +427,24 @@ def main():
         print("[error] fallaron todos los LLMs; se conserva news.json anterior")
         return 1
 
-    payload = build_output(items)
-    write_news_json(payload)
-    notify_telegram(payload, items, candidates)
+    publish(items, candidates)
     return 0
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = parser.add_subparsers(dest="cmd")
+    p_collect = sub.add_parser("collect", help="juntar candidatas en un JSON")
+    p_collect.add_argument("--out", default=CANDIDATES_PATH)
+    p_publish = sub.add_parser("publish", help="publicar items elegidos (news.json + Telegram)")
+    p_publish.add_argument("items")
+    p_publish.add_argument("--candidates", default=CANDIDATES_PATH)
+    args = parser.parse_args()
+    if args.cmd == "collect":
+        return cmd_collect(args.out)
+    if args.cmd == "publish":
+        return cmd_publish(args.items, args.candidates)
+    return cmd_full()
 
 
 if __name__ == "__main__":
