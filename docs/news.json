@@ -1,31 +1,31 @@
 {
-  "date": "2026-11-16",
-  "updated_at": "2026-11-16T16:48:19-03:00",
+  "date": "2026-12-15",
+  "updated_at": "2026-12-15T08:51:13-03:00",
   "items": [
     {
-      "title": "Qwen4-Max modelo de gran escala lanzado",
-      "brief": "Qwen4-Max llega como nuevo modelo de gran escala, ofreciendo mejor rendimiento y eficiencia para tareas de generación de texto.",
-      "detail": "El modelo fue presentado por la comunidad Qwen y destaca por su arquitectura optimizada. Según los benchmarks, supera a versiones anteriores en velocidad y precisión, lo que lo hace atractivo para desarrolladores que buscan balance entre coste y calidad."
+      "title": "OpenAI lanza Skydive para manejar la Mac",
+      "brief": "OpenAI presentó Skydive, una función de ChatGPT para Mac que ve tu pantalla y maneja las aplicaciones por vos con comandos de voz o texto.",
+      "detail": "Según OpenAI, es más de diez veces más rápido que el uso de computadora que ya tenía ChatGPT: una tarea de prueba bajó de once minutos a unos dos. Por ahora está para usuarios Pro fuera de Europa y para cuentas Business Premium, y la versión para Windows llega más adelante. Si movés el mouse le sacás el control, y antes de acciones delicadas como mandar un mensaje o borrar archivos te pide confirmación."
     },
     {
-      "title": "OpenAI amplía acceso gratuito a investigadores",
-      "brief": "OpenAI abre su programa ChatGPT for Academic Researchers a 200 mil científicos, brindándoles uso sin costo de sus modelos más avanzados.",
-      "detail": "La iniciativa busca acelerar la investigación en IA al eliminar barreras económicas. Los participantes podrán integrar los modelos en sus flujos de trabajo y publicar resultados sin restricciones de licencia."
+      "title": "Google estrena Gemini Agent",
+      "brief": "Google lanzó Gemini Agent, un modo de su asistente que trabaja todo el día con tu correo, tu calendario y la web, y te avisa de pendientes.",
+      "detail": "Con Gmail y Calendar conectados te arma un resumen a la mañana con prioridades, choques de agenda y mensajes urgentes, y puede preparar respuestas o seguir trámites web en segundo plano. Antes de mandar mensajes o comprar algo te pide confirmación. Es gratis para mayores de dieciocho años, pero por ahora solo en Estados Unidos, Canadá, Australia y Corea del Sur."
     },
     {
-      "title": "Apple prueba límites diarios para Siri IA",
-      "brief": "Apple prueba límites de uso diario en sus funciones de Siri e Inteligencia Artificial, controlando cuántas interacciones complejas pueden realizar los usuarios.",
-      "detail": "Las pruebas se incluyen en las versiones beta de iOS 27.3, iPadOS 27.3 y macOS 27.3. El objetivo es evitar sobrecargas de servidores y mejorar la experiencia al distribuir la carga."
+      "title": "Claude ya arma widgets para el celular",
+      "brief": "Anthropic sumó a la app de Claude la posibilidad de crear widgets para la pantalla de inicio del celular con solo describir qué querés ver.",
+      "detail": "Funciona en iPhone, iPad y Android, en beta y solo para los planes pagos Pro, Max y Ultra. Cada widget puede tomar datos de una aplicación conectada y de sitios web que vos apruebes, y se actualiza cada quince a sesenta minutos. Ojo que esas actualizaciones automáticas consumen el límite de uso del plan aunque no abras la app."
     },
     {
-      "title": "OpenAI lanza clasificador contra deepfakes de abuso infantil",
-      "brief": "OpenAI presenta una herramienta que filtra deepfakes para ayudar a líneas de ayuda contra abuso infantil, reduciendo el ruido de contenido dañino.",
-      "detail": "El clasificador, basado en modelos de visión, identifica rápidamente material manipulado que pueda ser usado para explotar menores. Según la agencia, la herramienta ya está en pruebas con organizaciones de protección infantil."
+      "title": "Perplexity ya vale 35 mil millones de dólares",
+      "brief": "Perplexity cerró una nueva ronda de inversión que la valúa en 35 mil millones de dólares, con participación importante de Nvidia.",
+      "detail": "No dijeron cuánta plata levantaron, pero la valuación casi duplica los 20 mil millones de su ronda de septiembre de 2025. El cambio de foco hacia clientes corporativos le está funcionando: las empresas ya son casi la mitad de sus ingresos y trabaja con 52 de las cien compañías más grandes de Estados Unidos."
     },
     {
-      "title": "Tutorial DeepSeek: cómo usarlo mejor que el 99 %",
-      "brief": "En su video, Alejavi Rivera muestra cómo usar DeepSeek, el ecosistema de IA más optimizado, con trucos que superan al 99 % de usuarios.",
-      "detail": "El tutorial cubre instalación, configuración y ejemplos prácticos de generación de texto y código. Además, revela atajos para reducir costos y mejorar la velocidad, útiles para desarrolladores argentinos."
+      "title": "Antigravity de Google ahora hace videos",
+      "brief": "En su último video, el canal de Alejavi Rivera cuenta que Google Antigravity se convirtió en un editor y creador de videos con inteligencia artificial.",
+      "detail": "Según el canal, la herramienta de Google ahora puede crear todo tipo de videos de forma automática. En el video muestra cómo usarla y qué se puede lograr con ella."
     }
   ]
 }
