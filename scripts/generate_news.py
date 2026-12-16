@@ -56,11 +56,14 @@ FEEDS = [
     {"name": "YouTube: canal 1", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxcDzs-4quJV4QsairlFYNg", "kind": "video", "max": 2},
     {"name": "YouTube: canal 2", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCl5-lvQyfILb-l2abPk4Ntg", "kind": "video", "max": 2},
     {"name": "YouTube: canal 3", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnjgxChqYYnyoqO4k_Q1d6Q", "kind": "video", "max": 2},
+    {"name": "YouTube: Jesús Veliz (overFLOW)", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCDEoMeQoD_6l0r6Zj9TKUgA", "kind": "video", "max": 2},
+    {"name": "YouTube: MoureDev", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxPD7bsocoAMq8Dj18kmGyQ", "kind": "video", "max": 2},
+    {"name": "YouTube: Dot CSV Lab", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOTko-zmnQTcOxSRdg5_uOQ", "kind": "video", "max": 2},
 ]
 
 # Ahorro de tokens: prompt chico (objetivo ~4-5K tokens)
 MAX_ITEMS_PER_FEED = 5
-MAX_ARTICLES_TOTAL = 34   # + hasta 6 videos = ~40 candidatas
+MAX_ARTICLES_TOTAL = 34   # + hasta 12 videos = ~46 candidatas
 SUMMARY_CHARS = 250
 ARTICLE_MAX_AGE = timedelta(hours=48)
 VIDEO_MAX_AGE = timedelta(days=7)  # los canales no publican todos los dias
