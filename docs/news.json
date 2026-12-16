@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-15",
-  "updated_at": "2026-12-15T08:51:13-03:00",
+  "date": "2026-12-16",
+  "updated_at": "2026-12-16T08:52:32-03:00",
   "items": [
     {
-      "title": "OpenAI lanza Skydive para manejar la Mac",
-      "brief": "OpenAI presentó Skydive, una función de ChatGPT para Mac que ve tu pantalla y maneja las aplicaciones por vos con comandos de voz o texto.",
-      "detail": "Según OpenAI, es más de diez veces más rápido que el uso de computadora que ya tenía ChatGPT: una tarea de prueba bajó de once minutos a unos dos. Por ahora está para usuarios Pro fuera de Europa y para cuentas Business Premium, y la versión para Windows llega más adelante. Si movés el mouse le sacás el control, y antes de acciones delicadas como mandar un mensaje o borrar archivos te pide confirmación."
+      "title": "Gemini ya maneja tu Mac gratis",
+      "brief": "Google liberó gratis el uso de la computadora de Gemini en Mac, que hace tareas en una ventana virtual sin tocar tu cursor.",
+      "detail": "Gemini trabaja en segundo plano haciendo scroll, tocando botones y escribiendo, algo que antes pedía una suscripción paga. En Mac además se conecta con Calendario, Mail, Mensajes, Notas y Recordatorios, y pide confirmación antes de mandar o guardar algo. Por ahora es solo en inglés y en Estados Unidos, India, Japón y Corea del Sur, sin fecha para Latinoamérica."
     },
     {
-      "title": "Google estrena Gemini Agent",
-      "brief": "Google lanzó Gemini Agent, un modo de su asistente que trabaja todo el día con tu correo, tu calendario y la web, y te avisa de pendientes.",
-      "detail": "Con Gmail y Calendar conectados te arma un resumen a la mañana con prioridades, choques de agenda y mensajes urgentes, y puede preparar respuestas o seguir trámites web en segundo plano. Antes de mandar mensajes o comprar algo te pide confirmación. Es gratis para mayores de dieciocho años, pero por ahora solo en Estados Unidos, Canadá, Australia y Corea del Sur."
+      "title": "El New York Times firma con Google",
+      "brief": "El New York Times cerró un acuerdo de varios años para que Google entrene su inteligencia artificial con sus artículos y muestre resúmenes.",
+      "detail": "Google podrá usar las notas del diario para entrenar modelos y mostrar fragmentos en sus productos, aunque no se sabe cuánto paga ni si habrá enlaces a los artículos. Es el segundo acuerdo de este tipo del Times, después del que hizo con Amazon. Mientras tanto, el diario sigue demandando a OpenAI, Microsoft, Perplexity y SpaceX por derechos de autor."
     },
     {
-      "title": "Claude ya arma widgets para el celular",
-      "brief": "Anthropic sumó a la app de Claude la posibilidad de crear widgets para la pantalla de inicio del celular con solo describir qué querés ver.",
-      "detail": "Funciona en iPhone, iPad y Android, en beta y solo para los planes pagos Pro, Max y Ultra. Cada widget puede tomar datos de una aplicación conectada y de sitios web que vos apruebes, y se actualiza cada quince a sesenta minutos. Ojo que esas actualizaciones automáticas consumen el límite de uso del plan aunque no abras la app."
+      "title": "Los robots con IA todavía fallan mucho",
+      "brief": "Una prueba con veinte modelos en robots reales mostró que ni el mejor logra completar con éxito siquiera la mitad de las tareas industriales.",
+      "detail": "La empresa Midcentury probó tareas como clasificar tornillos, conectar un cable de red o sacar placas de una caja, con tres mil ensayos entre robots físicos y simulación. El mejor fue GPT 6.2 Astra de OpenAI con 48 por ciento, seguido por Gemini 4 Neon con 36 y Claude Fable 5.2 con 24. Once de los doce modelos especializados en robótica no completaron ningún ejercicio."
     },
     {
-      "title": "Perplexity ya vale 35 mil millones de dólares",
-      "brief": "Perplexity cerró una nueva ronda de inversión que la valúa en 35 mil millones de dólares, con participación importante de Nvidia.",
-      "detail": "No dijeron cuánta plata levantaron, pero la valuación casi duplica los 20 mil millones de su ronda de septiembre de 2025. El cambio de foco hacia clientes corporativos le está funcionando: las empresas ya son casi la mitad de sus ingresos y trabaja con 52 de las cien compañías más grandes de Estados Unidos."
+      "title": "Goodfire levanta 200 millones de dólares",
+      "brief": "Goodfire, una startup que audita cómo piensan los modelos de inteligencia artificial y trabaja para OpenAI, consiguió 200 millones de dólares de inversión.",
+      "detail": "La ronda la lideró el fondo NEA y valúa a la empresa en 2100 millones de dólares. Goodfire se mete dentro de los laboratorios para entender por qué los modelos se comportan como lo hacen. En noviembre OpenAI la sumó como una de sus auditoras de seguridad, junto a otras como METR y Apollo Research."
     },
     {
-      "title": "Antigravity de Google ahora hace videos",
-      "brief": "En su último video, el canal de Alejavi Rivera cuenta que Google Antigravity se convirtió en un editor y creador de videos con inteligencia artificial.",
-      "detail": "Según el canal, la herramienta de Google ahora puede crear todo tipo de videos de forma automática. En el video muestra cómo usarla y qué se puede lograr con ella."
+      "title": "Dot CSV Lab analiza Skydive y GPT 6.3 Astra",
+      "brief": "En su último video, el canal Dot CSV Lab repasa Skydive y GPT 6.3 Astra, la apuesta de OpenAI para cerrar el año a lo grande.",
+      "detail": "Skydive es la herramienta de OpenAI para que ChatGPT maneje tu computadora con la voz, por ahora reservada a los planes más caros. GPT 6.3 Astra es su nuevo modelo, y el video cuenta qué traen ambas novedades. Es un buen complemento para comparar con la propuesta gratuita de Google en Mac."
     }
   ]
 }
