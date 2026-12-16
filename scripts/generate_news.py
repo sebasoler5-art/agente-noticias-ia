@@ -36,7 +36,7 @@ import requests
 # max: tope de entradas de ese feed (default MAX_ITEMS_PER_FEED)
 # ---------------------------------------------------------------------------
 FEEDS = [
-    {"name": "arXiv cs.AI", "url": "http://export.arxiv.org/rss/cs.AI", "kind": "article", "max": 3},
+    {"name": "arXiv cs.AI", "url": "https://rss.arxiv.org/rss/cs.AI", "kind": "article", "max": 3},
     {"name": "Hacker News", "url": "https://hnrss.org/best", "kind": "article", "ai_filter": True},
     {"name": "OpenAI", "url": "https://openai.com/news/rss.xml", "kind": "article"},
     {"name": "TechCrunch IA", "url": "https://techcrunch.com/category/artificial-intelligence/feed/", "kind": "article"},
