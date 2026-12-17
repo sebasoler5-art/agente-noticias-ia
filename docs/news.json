@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-16",
-  "updated_at": "2026-12-16T08:52:32-03:00",
+  "date": "2026-12-17",
+  "updated_at": "2026-12-17T08:53:37-03:00",
   "items": [
     {
-      "title": "Gemini ya maneja tu Mac gratis",
-      "brief": "Google liberó gratis el uso de la computadora de Gemini en Mac, que hace tareas en una ventana virtual sin tocar tu cursor.",
-      "detail": "Gemini trabaja en segundo plano haciendo scroll, tocando botones y escribiendo, algo que antes pedía una suscripción paga. En Mac además se conecta con Calendario, Mail, Mensajes, Notas y Recordatorios, y pide confirmación antes de mandar o guardar algo. Por ahora es solo en inglés y en Estados Unidos, India, Japón y Corea del Sur, sin fecha para Latinoamérica."
+      "title": "OpenAI dice que su IA resolvio la conjetura de Beal",
+      "brief": "OpenAI asegura que uno de sus modelos demostro la conjetura de Beal, un problema matematico que tiene un premio de un millon de dolares.",
+      "detail": "La demostracion se publico en el repositorio de matematicas de OpenAI y paso todos los controles del verificador formal Lean, segun el matematico Andrew Sutherland del MIT. Igual el propio Sutherland aclara que eso solo valida lo que se formalizo, y la misma OpenAI lo presenta como datos de investigacion en bruto que pueden tener errores. Para cobrar el premio tiene que salir en una revista con revision de pares y ser aceptada por la comunidad durante al menos dos anios, asi que falta bastante."
     },
     {
-      "title": "El New York Times firma con Google",
-      "brief": "El New York Times cerró un acuerdo de varios años para que Google entrene su inteligencia artificial con sus artículos y muestre resúmenes.",
-      "detail": "Google podrá usar las notas del diario para entrenar modelos y mostrar fragmentos en sus productos, aunque no se sabe cuánto paga ni si habrá enlaces a los artículos. Es el segundo acuerdo de este tipo del Times, después del que hizo con Amazon. Mientras tanto, el diario sigue demandando a OpenAI, Microsoft, Perplexity y SpaceX por derechos de autor."
+      "title": "Cuatro estados de Estados Unidos demandan a los grandes laboratorios de IA",
+      "brief": "Rhode Island, Kentucky, New Hampshire y Nuevo Mexico demandaron a OpenAI, Anthropic, Google y otras empresas para frenar los modelos de IA mas avanzados.",
+      "detail": "Piden que esos modelos no avancen hasta que un tercero independiente certifique que son seguros, ademas de supervision externa y que las empresas respondan por los danios que causen. La demanda suma declaraciones juradas de ex investigadores de OpenAI y Anthropic que dicen que la presion comercial recorto pruebas de seguridad. Anthropic dijo que apoya una supervision estatal fuerte pero se opone a esta demanda, y OpenAI no respondio."
     },
     {
-      "title": "Los robots con IA todavía fallan mucho",
-      "brief": "Una prueba con veinte modelos en robots reales mostró que ni el mejor logra completar con éxito siquiera la mitad de las tareas industriales.",
-      "detail": "La empresa Midcentury probó tareas como clasificar tornillos, conectar un cable de red o sacar placas de una caja, con tres mil ensayos entre robots físicos y simulación. El mejor fue GPT 6.2 Astra de OpenAI con 48 por ciento, seguido por Gemini 4 Neon con 36 y Claude Fable 5.2 con 24. Once de los doce modelos especializados en robótica no completaron ningún ejercicio."
+      "title": "Dot CSV Lab repasa GPT 6.3 Astra y Skydive",
+      "brief": "En su ultimo video, el canal Dot CSV Lab cuenta que OpenAI cierra el anio con su nuevo modelo GPT 6.3 Astra y el sistema Skydive.",
+      "detail": "Skydive es la nueva herramienta de ChatGPT que permite controlar la computadora hablando, conversando con el asistente para que haga tareas por vos. El video repasa las dos novedades con las que OpenAI quiere terminar el anio a lo grande. Si queres ver como funcionan en la practica, es un buen punto de partida."
     },
     {
-      "title": "Goodfire levanta 200 millones de dólares",
-      "brief": "Goodfire, una startup que audita cómo piensan los modelos de inteligencia artificial y trabaja para OpenAI, consiguió 200 millones de dólares de inversión.",
-      "detail": "La ronda la lideró el fondo NEA y valúa a la empresa en 2100 millones de dólares. Goodfire se mete dentro de los laboratorios para entender por qué los modelos se comportan como lo hacen. En noviembre OpenAI la sumó como una de sus auditoras de seguridad, junto a otras como METR y Apollo Research."
+      "title": "La IA ayuda a encontrar nuevos superconductores",
+      "brief": "Investigadores de la Universidad de Cornell usaron inteligencia artificial para descubrir una nueva familia de superconductores y mas de mil materiales candidatos.",
+      "detail": "Los superconductores son materiales que conducen electricidad sin perdidas y se consideran clave para la computacion del futuro. Con la ayuda de la IA, el equipo identifico mas de mil candidatos para seguir estudiando, algo que a mano llevaria muchisimo mas tiempo."
     },
     {
-      "title": "Dot CSV Lab analiza Skydive y GPT 6.3 Astra",
-      "brief": "En su último video, el canal Dot CSV Lab repasa Skydive y GPT 6.3 Astra, la apuesta de OpenAI para cerrar el año a lo grande.",
-      "detail": "Skydive es la herramienta de OpenAI para que ChatGPT maneje tu computadora con la voz, por ahora reservada a los planes más caros. GPT 6.3 Astra es su nuevo modelo, y el video cuenta qué traen ambas novedades. Es un buen complemento para comparar con la propuesta gratuita de Google en Mac."
+      "title": "ElevenLabs lanza Voice Design v4",
+      "brief": "ElevenLabs presento Voice Design v4, una herramienta que crea voces sinteticas reutilizables a partir de una descripcion escrita en texto.",
+      "detail": "En la descripcion podes pedir acento regional, edad aparente, textura de la voz o forma de hablar. Tambien permite transformar una voz que ya creaste, por ejemplo hacerla mas grande o cambiarle el acento, manteniendo parte de su identidad. Ya esta disponible en ElevenCreative y en su interfaz para desarrolladores."
     }
   ]
 }
