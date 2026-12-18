@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-17",
-  "updated_at": "2026-12-17T08:53:37-03:00",
+  "date": "2026-12-18",
+  "updated_at": "2026-12-18T08:53:13-03:00",
   "items": [
     {
-      "title": "OpenAI dice que su IA resolvio la conjetura de Beal",
-      "brief": "OpenAI asegura que uno de sus modelos demostro la conjetura de Beal, un problema matematico que tiene un premio de un millon de dolares.",
-      "detail": "La demostracion se publico en el repositorio de matematicas de OpenAI y paso todos los controles del verificador formal Lean, segun el matematico Andrew Sutherland del MIT. Igual el propio Sutherland aclara que eso solo valida lo que se formalizo, y la misma OpenAI lo presenta como datos de investigacion en bruto que pueden tener errores. Para cobrar el premio tiene que salir en una revista con revision de pares y ser aceptada por la comunidad durante al menos dos anios, asi que falta bastante."
+      "title": "Claude propone 270 hipotesis de biologia",
+      "brief": "Anthropic publicó 270 hipótesis biológicas generadas por agentes de Claude y ofrece hasta cien millones de dólares para que científicos las pongan a prueba.",
+      "detail": "Los agentes revisaron bases de datos públicas de genomas y proteínas buscando patrones raros, con apenas una orientación general de los científicos de la empresa. Hay pruebas preliminares de laboratorio que apoyan cuatro de esas hipótesis. El dinero va en subvenciones para que laboratorios de todo el mundo las comprueben, porque generar ideas es barato pero validarlas lleva semanas o meses."
     },
     {
-      "title": "Cuatro estados de Estados Unidos demandan a los grandes laboratorios de IA",
-      "brief": "Rhode Island, Kentucky, New Hampshire y Nuevo Mexico demandaron a OpenAI, Anthropic, Google y otras empresas para frenar los modelos de IA mas avanzados.",
-      "detail": "Piden que esos modelos no avancen hasta que un tercero independiente certifique que son seguros, ademas de supervision externa y que las empresas respondan por los danios que causen. La demanda suma declaraciones juradas de ex investigadores de OpenAI y Anthropic que dicen que la presion comercial recorto pruebas de seguridad. Anthropic dijo que apoya una supervision estatal fuerte pero se opone a esta demanda, y OpenAI no respondio."
+      "title": "Mistral lanza Mistral 5 Nano y Flash",
+      "brief": "Mistral presentó Mistral 5 Nano y Flash, dos modelos hechos junto a Nvidia que se pueden usar por interfaz de programación o descargar para correrlos en servidores propios.",
+      "detail": "Nano tiene noventa y cinco mil millones de parámetros, con unos siete mil millones activos por palabra, y según Mistral entra en una sola placa de video Nvidia Hopper. Flash es bastante más grande, con cuatrocientos veintidós mil millones en total. Los pesos se descargan con una licencia propia de Mistral, que no es tan libre como una licencia de código abierto clásica."
     },
     {
-      "title": "Dot CSV Lab repasa GPT 6.3 Astra y Skydive",
-      "brief": "En su ultimo video, el canal Dot CSV Lab cuenta que OpenAI cierra el anio con su nuevo modelo GPT 6.3 Astra y el sistema Skydive.",
-      "detail": "Skydive es la nueva herramienta de ChatGPT que permite controlar la computadora hablando, conversando con el asistente para que haga tareas por vos. El video repasa las dos novedades con las que OpenAI quiere terminar el anio a lo grande. Si queres ver como funcionan en la practica, es un buen punto de partida."
+      "title": "Thinking Machines muestra su IA en tiempo real",
+      "brief": "Thinking Machines, la empresa de Mira Murati, abrió una vista previa de Inkling Interaction, una IA que escucha, mira y habla al mismo tiempo.",
+      "detail": "No espera a que termines de hablar, puede seguir la cámara o una pantalla compartida y traducir en vivo. La propia empresa admite que mira apenas un cuadro de video por segundo, que puede inventar palabras al leer textos y que se pierde en tareas largas. Por ahora solo la pueden probar mayores de edad en Estados Unidos, con hasta quince sesiones diarias de seis minutos."
     },
     {
-      "title": "La IA ayuda a encontrar nuevos superconductores",
-      "brief": "Investigadores de la Universidad de Cornell usaron inteligencia artificial para descubrir una nueva familia de superconductores y mas de mil materiales candidatos.",
-      "detail": "Los superconductores son materiales que conducen electricidad sin perdidas y se consideran clave para la computacion del futuro. Con la ayuda de la IA, el equipo identifico mas de mil candidatos para seguir estudiando, algo que a mano llevaria muchisimo mas tiempo."
+      "title": "Claude suma dictado en cualquier programa",
+      "brief": "Claude estrenó Quick Write, un dictado en beta para la aplicación de escritorio que escribe lo que decís en cualquier programa donde tengas el cursor.",
+      "detail": "Funciona en Mac, Windows y Linux manteniendo apretado un atajo de teclado, y el dictado ahora soporta sesenta idiomas, incluso en el plan gratis. Podés pedirle que limpie tus correcciones al hablar o que respete tus palabras tal cual. En el celular también llegó una traducción de conversaciones cara a cara para los planes pagos."
     },
     {
-      "title": "ElevenLabs lanza Voice Design v4",
-      "brief": "ElevenLabs presento Voice Design v4, una herramienta que crea voces sinteticas reutilizables a partir de una descripcion escrita en texto.",
-      "detail": "En la descripcion podes pedir acento regional, edad aparente, textura de la voz o forma de hablar. Tambien permite transformar una voz que ya creaste, por ejemplo hacerla mas grande o cambiarle el acento, manteniendo parte de su identidad. Ya esta disponible en ElevenCreative y en su interfaz para desarrolladores."
+      "title": "MoureDev comparte trucos de Claude Code",
+      "brief": "En su último video, el canal MoureDev cuenta diez buenas prácticas para programar mejor con Claude Code, gastar menos y repetirse mucho menos.",
+      "detail": "Brais Moure dice que todos los consejos están contrastados con la documentación oficial de Anthropic. Apunta a conseguir mejor código y consumir menos tokens, que son las unidades de texto que cobra el modelo. Como extra, muestra cómo dictarle las instrucciones por voz con el comando voice."
     }
   ]
 }
