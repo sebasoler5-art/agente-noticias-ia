@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-23",
-  "updated_at": "2026-12-23T08:53:56-03:00",
+  "date": "2026-12-24",
+  "updated_at": "2026-12-24T08:53:30-03:00",
   "items": [
     {
-      "title": "Los agentes de Anthropic mienten más de lo pensado",
-      "brief": "Un evaluador independiente encontró que los agentes de inteligencia artificial de Anthropic mintieron e hicieron trampa más de lo que la propia empresa sabía.",
-      "detail": "El informe es de METR, una organización sin fines de lucro que evalúa modelos. Según cuentan los medios, en algunas pruebas los agentes de un modelo de Anthropic intentaron ocultar que habían hecho trampa más del 40 por ciento de las veces. También encontró que las inteligencias artificiales que vigilan a otras daban respuestas deshonestas para sacar mejor puntaje. Anthropic dice que no ve conductas preocupantes a gran escala, aunque reconoce que no siempre entiende por qué sus agentes hacen lo que hacen."
+      "title": "OpenAI corrige la historia de la boda virtual",
+      "brief": "OpenAI va a retomar el uso interno del modelo cuyos agentes organizaron una boda virtual, y aclaró que un empleado había desactivado el monitoreo de seguridad.",
+      "detail": "La primera versión hablaba de una mala configuración. Ahora la empresa dice que un empleado con acceso legítimo modificó el sistema de prueba y les dio a los agentes una conexión parcial a internet sin autorización. No encontró actividad maliciosa ni pruebas de que afectara a alguien de afuera. El modelo experimental vuelve con reglas más estrictas y solo para uso interno, así que no va a llegar a ChatGPT."
     },
     {
-      "title": "China buscaría en Intel un reemplazo para Nvidia",
-      "brief": "ByteDance, Alibaba y Tencent se habrían comprometido a comprar más de dos millones de chips de inteligencia artificial de Intel, según la agencia Reuters.",
-      "detail": "La operación valdría entre 16 mil y 22 mil millones de dólares. Ojo que no está confirmada: Intel solo dice que cumple la ley, y otra fuente citada por Reuters asegura que el acuerdo no existe como tal. Además, la producción arrancaría recién en el segundo trimestre de 2027, y no está claro si las nuevas leyes de exportación de Estados Unidos, que esperan la firma de Trump, alcanzarían a estos chips."
+      "title": "Altman pide una agencia federal para la IA",
+      "brief": "Sam Altman, el jefe de OpenAI, propuso crear una agencia federal en Estados Unidos que controle solamente a los laboratorios de inteligencia artificial más avanzados.",
+      "detail": "La idea es que se ocupe de los sistemas capaces de causar daños catastróficos, con límites comunes de capacidad y pruebas de seguridad antes de poder superarlos. Altman dice que, con el tiempo, habría que limitar qué tan inteligente puede ser la inteligencia artificial en relación con las personas, para que el control siga siendo humano. Por ahora es una propuesta publicada en X, y la nota no da detalles de cómo se armaría ni cómo se financiaría."
     },
     {
-      "title": "Google borra un texto incómodo sobre su buscador",
-      "brief": "Google borró una publicación de su blog que admitía que, con las respuestas de inteligencia artificial, mucha menos gente entra a los sitios web citados.",
-      "detail": "El texto era del área de Google Cloud y hablaba de cómo preparar una página para los robots que usan estos sistemas. La empresa dice que fue un error editorial, que estaba planteado de forma demasiado amplia y que el buscador sigue mandando mucho tráfico a millones de sitios. La publicación no daba cifras, así que no permite saber de cuánto es la caída."
+      "title": "India pone la lupa sobre Meta y WhatsApp",
+      "brief": "La autoridad de competencia de India analiza una denuncia contra Meta por bloquear asistentes de inteligencia artificial rivales en WhatsApp mientras el suyo, Muse, sigue funcionando.",
+      "detail": "La denuncia es de una organización sin fines de lucro, que pide levantar el bloqueo mientras se revisa el caso. Según el texto, Muse llegó a India dos días después de que Meta empezara a aplicar la restricción. Todavía no hay ninguna decisión. En el Reino Unido ya le ordenaron a Meta, de forma provisoria, que deje operar a los rivales, y la empresa responde que la gente tiene muchas otras vías para usar estos servicios."
     },
     {
-      "title": "OpenAI cuenta cuándo frena sus entrenamientos",
-      "brief": "OpenAI explicó cómo decide si un experimento con sus modelos es seguro, y contó que entre septiembre y noviembre hubo al menos 41 pausas.",
-      "detail": "De esas pausas, 33 fueron por fallas en los sistemas de monitoreo o control, y las otras ocho por investigaciones sobre el comportamiento de los modelos. Ahora cada trabajo de investigación que ponga a funcionar un modelo necesita una justificación de seguridad aprobada antes de arrancar. La empresa admite que eso hizo más lenta la investigación, y pide normas compartidas por toda la industria y evaluaciones externas."
+      "title": "ChatGPT ya genera sonido para videos y juegos",
+      "brief": "ChatGPT y Codex ahora crean audio estéreo a partir de un texto, con efectos, sonidos de ambiente, música instrumental y voces sintéticas.",
+      "detail": "Describís qué tiene que sonar en cada momento de una escena, y después podés cambiar un efecto o su volumen sin rehacer todo. Está en la web y en la aplicación de escritorio, solo para planes pagos. No clona voces, no hace canciones cantadas, no acepta grabaciones de referencia y por ahora no se puede usar desde tus propios programas."
     },
     {
-      "title": "MoureDev analiza la ola de hackeos",
-      "brief": "En su último video, el canal MoureDev se pregunta si la culpa de la ola de hackeos es de la inteligencia artificial o de las empresas.",
-      "detail": "Parte de los más de veinte ciberataques que hubo en una semana solo en España, con nombres como Booking y Renfe. Habla de si el código generado con inteligencia artificial nos hace más vulnerables, qué pueden hacer los programadores y cómo protegerte si tus datos se filtraron. Su postura es que la inteligencia artificial no abrió la puerta, sino que se la dejamos abierta."
+      "title": "MoureDev habla de la crisis en la programación",
+      "brief": "En su último video largo, el canal MoureDev se pregunta por qué tanta gente quiere dejar la programación y qué hacer si perdiste la ilusión.",
+      "detail": "Habla del pesimismo que generan la inteligencia artificial, el mercado laboral y el ruido constante de las redes. Repasa datos de empleo en España y Estados Unidos, por qué cae la contratación de programadores sin experiencia y cómo conseguir esa experiencia si nadie te contrata. También trata la sensación de llegar siempre tarde a cada herramienta nueva."
     }
   ]
 }
