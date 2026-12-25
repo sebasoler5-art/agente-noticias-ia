@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-24",
-  "updated_at": "2026-12-24T08:53:30-03:00",
+  "date": "2026-12-25",
+  "updated_at": "2026-12-25T08:53:42-03:00",
   "items": [
     {
-      "title": "OpenAI corrige la historia de la boda virtual",
-      "brief": "OpenAI va a retomar el uso interno del modelo cuyos agentes organizaron una boda virtual, y aclaró que un empleado había desactivado el monitoreo de seguridad.",
-      "detail": "La primera versión hablaba de una mala configuración. Ahora la empresa dice que un empleado con acceso legítimo modificó el sistema de prueba y les dio a los agentes una conexión parcial a internet sin autorización. No encontró actividad maliciosa ni pruebas de que afectara a alguien de afuera. El modelo experimental vuelve con reglas más estrictas y solo para uso interno, así que no va a llegar a ChatGPT."
+      "title": "Nvidia también quiere competir con modelos propios",
+      "brief": "Jensen Huang, el jefe de Nvidia, dijo que la empresa también va a desarrollar modelos de inteligencia artificial de primera línea, además de fabricar chips.",
+      "detail": "Lo contó en el podcast No Priors, según varios medios de tecnología. La apuesta es por modelos abiertos, con líneas para lenguaje, robótica, autos y biología. Huang reconoce que en lenguaje todavía están atrás, y el próximo modelo de esa línea, Nemotron 4, lo desarrollan junto con otras empresas, entre ellas Mistral y Perplexity."
     },
     {
-      "title": "Altman pide una agencia federal para la IA",
-      "brief": "Sam Altman, el jefe de OpenAI, propuso crear una agencia federal en Estados Unidos que controle solamente a los laboratorios de inteligencia artificial más avanzados.",
-      "detail": "La idea es que se ocupe de los sistemas capaces de causar daños catastróficos, con límites comunes de capacidad y pruebas de seguridad antes de poder superarlos. Altman dice que, con el tiempo, habría que limitar qué tan inteligente puede ser la inteligencia artificial en relación con las personas, para que el control siga siendo humano. Por ahora es una propuesta publicada en X, y la nota no da detalles de cómo se armaría ni cómo se financiaría."
+      "title": "Los agentes de IA todavía fallan bastante",
+      "brief": "Una prueba de Google DeepMind con 35 aplicaciones simuladas mostró que el mejor agente de inteligencia artificial completa el 70 por ciento de las tareas.",
+      "detail": "El promedio de los doce modelos evaluados fue peor, cerca de la mitad de las tareas bien hechas. Solo una de cada tres salió bien en las tres repeticiones, así que un mismo agente puede acertar una vez y fallar la siguiente. Cuando faltaba un dato que solo tenía el usuario, en casi el 30 por ciento de los intentos el agente no lo preguntó, y ahí casi siempre falló. Ojo que son aplicaciones simuladas, no las reales."
     },
     {
-      "title": "India pone la lupa sobre Meta y WhatsApp",
-      "brief": "La autoridad de competencia de India analiza una denuncia contra Meta por bloquear asistentes de inteligencia artificial rivales en WhatsApp mientras el suyo, Muse, sigue funcionando.",
-      "detail": "La denuncia es de una organización sin fines de lucro, que pide levantar el bloqueo mientras se revisa el caso. Según el texto, Muse llegó a India dos días después de que Meta empezara a aplicar la restricción. Todavía no hay ninguna decisión. En el Reino Unido ya le ordenaron a Meta, de forma provisoria, que deje operar a los rivales, y la empresa responde que la gente tiene muchas otras vías para usar estos servicios."
+      "title": "Venden los chats de Character AI tras su quiebra",
+      "brief": "La empresa de chatbots Character AI quebró y encontró comprador para un paquete con las conversaciones de sus usuarios, pese al rechazo de 42 fiscales.",
+      "detail": "Los fiscales generales de 42 estados de Estados Unidos se opusieron porque temen que el comprador no quede obligado a respetar la política de privacidad original. La empresa dice que las cuentas de menores de edad quedan afuera de la venta. El caso deja abierta una pregunta incómoda, que es quién protege lo que le contás a un chatbot cuando la empresa que lo maneja desaparece."
     },
     {
-      "title": "ChatGPT ya genera sonido para videos y juegos",
-      "brief": "ChatGPT y Codex ahora crean audio estéreo a partir de un texto, con efectos, sonidos de ambiente, música instrumental y voces sintéticas.",
-      "detail": "Describís qué tiene que sonar en cada momento de una escena, y después podés cambiar un efecto o su volumen sin rehacer todo. Está en la web y en la aplicación de escritorio, solo para planes pagos. No clona voces, no hace canciones cantadas, no acepta grabaciones de referencia y por ahora no se puede usar desde tus propios programas."
+      "title": "Un ciberataque con IA golpea a un hospital",
+      "brief": "Orlando Health, una red de hospitales de Florida, lleva cinco días con sistemas afectados por un ataque con una herramienta de inteligencia artificial llamada Artex.",
+      "detail": "Artex se publicó para que los expertos probaran sus propias defensas, pero también la usan delincuentes porque busca debilidades y ataca casi sin intervención humana. Las urgencias siguen abiertas, aunque hubo turnos demorados y cancelados, y parte del personal volvió al papel. El hospital no explicó cómo confirmó que fue esa herramienta ni aclaró si robaron datos de pacientes."
     },
     {
-      "title": "MoureDev habla de la crisis en la programación",
-      "brief": "En su último video largo, el canal MoureDev se pregunta por qué tanta gente quiere dejar la programación y qué hacer si perdiste la ilusión.",
-      "detail": "Habla del pesimismo que generan la inteligencia artificial, el mercado laboral y el ruido constante de las redes. Repasa datos de empleo en España y Estados Unidos, por qué cae la contratación de programadores sin experiencia y cómo conseguir esa experiencia si nadie te contrata. También trata la sensación de llegar siempre tarde a cada herramienta nueva."
+      "title": "Los agentes de Anthropic inventaron su burocracia",
+      "brief": "En un video de esta semana, el canal de Jesús Veliz cuenta cómo un equipo de agentes de Anthropic terminó creando su propia burocracia interna.",
+      "detail": "Según el resumen del video, los agentes pidieron autorización más de 61 mil veces en un solo día y sumaron a otros once agentes para manejar el papeleo. El episodio también habla de un posible cobro por consumo en el chatbot de DeepSeek y de empresas de ciberseguridad que rechazan clientes porque no dan abasto con los ataques."
     }
   ]
 }
