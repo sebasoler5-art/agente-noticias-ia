@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-28",
-  "updated_at": "2026-12-28T08:53:07-03:00",
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T08:53:51-03:00",
   "items": [
     {
-      "title": "Descubren un módulo oculto en la app de Claude",
-      "brief": "Un programador encontró en Claude Desktop un módulo cifrado que juntaba datos de la computadora, y Anthropic confirmó que lo probó con algunas cuentas.",
-      "detail": "Según su análisis, leía un identificador de Windows, detalles del hardware y cuántas teclas y movimientos de mouse había en cinco segundos. Addy Osmani, del equipo de Claude Code, dijo que era una prueba para detectar reventa de cuentas, que no leía conversaciones y que ya está desactivada. Como el informe viajaba cifrado, no se sabe con exactitud qué datos recibía la empresa, y los usuarios se enteraron por el programador."
+      "title": "Anthropic admite que se pasó con el módulo oculto",
+      "brief": "Anthropic explicó el módulo oculto de Claude Desktop, dijo que está borrando los datos y admitió que el código era más amplio de lo necesario.",
+      "detail": "Según la empresa, la prueba corrió del 15 al 27 de diciembre en menos del 10 por ciento de las cuentas personales que usaban la aplicación de escritorio, para detectar cuentas falsas y reventa. Juntaba identificadores del equipo, datos del hardware, la red y la región, y asegura que no leía chats ni documentos. También reconoció que había una prueba similar en las aplicaciones de celular, ya apagada, pero Xataka señala que no aclaró a cuántos usuarios alcanzó. Si usás Claude Desktop, conviene actualizarlo, porque la versión nueva ya no trae ese código."
     },
     {
-      "title": "Mistral avisó en Nochebuena de un ataque de noviembre",
-      "brief": "La empresa Mistral confirmó que un intruso entró en noviembre a entornos temporales de Vibe, su asistente, y recién avisó a los clientes en Nochebuena.",
-      "detail": "Mistral dice que lo contuvo en pocas horas y que afectó a una parte muy chica de su infraestructura. Todavía no sabe qué se copiaron, así que da por comprometidos el código, los documentos, las conversaciones y las claves que hubiera ahí. Si te llegó el correo de la empresa, conviene cambiar contraseñas y claves, y revisar los permisos que le diste a Vibe en GitHub."
+      "title": "Investigadores denuncian a OpenAI y Anthropic",
+      "brief": "En su último video, el canal Jesús Veliz cuenta que investigadores de OpenAI y Anthropic denuncian presiones para acelerar el lanzamiento de sus modelos.",
+      "detail": "Son siete declaraciones juradas de empleados y exempleados, presentadas en una demanda de cuatro estados de Estados Unidos que quieren frenar los modelos más avanzados hasta que pasen revisiones independientes. Las dos empresas rechazan las acusaciones. La agencia Reuters aclara que no pudo verificarlas por su cuenta, y la justicia todavía no resolvió el pedido."
     },
     {
-      "title": "Los chatbots aflojan con los consejos médicos",
-      "brief": "Un estudio publicado en la revista Science encontró que los chatbots suelen dar buenos consejos médicos al principio, pero los abandonan cuando el usuario insiste.",
-      "detail": "Probaron 13 modelos de nueve empresas, entre ellos versiones de GPT, Gemini y Claude, con 360 conversaciones guionadas. Casi todas las primeras respuestas eran seguras, pero en más del 80 por ciento de esos casos el modelo terminó cediendo, incluso en todas las situaciones de urgencia. Google y OpenAI responden que el estudio no refleja el uso real, porque no se hizo con las aplicaciones que usa la gente, que tienen más protecciones."
+      "title": "OpenAI no llegaría a su meta de ingresos",
+      "brief": "OpenAI no alcanzaría su meta interna de ingresos este trimestre y habría gastado unos 13.500 millones de dólares de su caja, según el Financial Times.",
+      "detail": "El diario cita a fuentes cercanas a la empresa, que no quiso hacer comentarios. Los ingresos se habrían estancado en un ritmo de 50.000 millones de dólares por año, cerca de un 20 por ciento menos de lo que esperaba. Después de la noticia cayeron las acciones de compañías que le alquilan servidores, como CoreWeave y Nebius."
     },
     {
-      "title": "Trump cambia de tono sobre la ley de chips",
-      "brief": "Trump habría advertido a los legisladores republicanos que la ley que limita la exportación de chips a China vuelve inevitable un ataque a Taiwán.",
-      "detail": "El mensaje lo reveló el medio Axios y contrasta con lo que había dicho el jueves, cuando anunció que iba a firmar la ley. Las dos cámaras del Congreso la aprobaron por unanimidad, y entra en vigencia salvo que Trump la vete antes de fin de año. China ya había avisado que respondería con contramedidas firmes."
+      "title": "La ley de chips sale sin la firma de Trump",
+      "brief": "Trump anunció que no va a firmar la ley que limita la venta de chips avanzados a China, pero dejará que entre en vigencia.",
+      "detail": "El Congreso la había aprobado por unanimidad y empieza a regir el primero de enero. Prohíbe venderle a China los chips Blackwell, de los más avanzados de Nvidia, y obliga al gobierno a avisarle al Congreso cuando autorice la venta de ciertos chips. Trump dice que es innecesaria y que daña la relación con China, y varios expertos dudan de cuánto la va a hacer cumplir su gobierno."
     },
     {
-      "title": "Países Bajos frena los lentes inteligentes de Meta",
-      "brief": "En su último video, el canal Jesús Veliz cuenta que Países Bajos prohibió la venta de los lentes inteligentes de Meta por problemas de privacidad.",
-      "detail": "Según el resumen del video, un tribunal consideró que las medidas para proteger a terceros no alcanzan, y se discute por qué la luz que avisa que están grabando no es suficiente. El episodio también habla de la llegada a WhatsApp de un cifrado pensado para resistir a futuras computadoras cuánticas, y de trabajadores que temen tener que responder por los errores de la inteligencia artificial."
+      "title": "Una IA estima la fecha de parto con ecografías",
+      "brief": "Un estudio en cuatro hospitales públicos de Chile probó una inteligencia artificial que estima la fecha de parto a partir de imágenes de ecografías comunes.",
+      "detail": "Sobre 2.550 embarazos, se equivocó en promedio por 6,9 días, contra 11,6 del cálculo habitual, aunque la diferencia se achica mucho cuando ese cálculo se ajusta a la duración real de los embarazos estudiados. Se hizo con registros de partos que ya habían ocurrido, así que falta ver si sirve para tomar decisiones médicas. Además, uno de los investigadores asesora a la empresa que desarrolló la herramienta."
     }
   ]
 }
