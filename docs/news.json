@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-29",
-  "updated_at": "2026-12-29T08:53:51-03:00",
+  "date": "2026-12-30",
+  "updated_at": "2026-12-30T08:53:59-03:00",
   "items": [
     {
-      "title": "Anthropic admite que se pasó con el módulo oculto",
-      "brief": "Anthropic explicó el módulo oculto de Claude Desktop, dijo que está borrando los datos y admitió que el código era más amplio de lo necesario.",
-      "detail": "Según la empresa, la prueba corrió del 15 al 27 de diciembre en menos del 10 por ciento de las cuentas personales que usaban la aplicación de escritorio, para detectar cuentas falsas y reventa. Juntaba identificadores del equipo, datos del hardware, la red y la región, y asegura que no leía chats ni documentos. También reconoció que había una prueba similar en las aplicaciones de celular, ya apagada, pero Xataka señala que no aclaró a cuántos usuarios alcanzó. Si usás Claude Desktop, conviene actualizarlo, porque la versión nueva ya no trae ese código."
+      "title": "Le robaron a Google código de Gemini",
+      "brief": "Google confirmó que un atacante entró en uno de sus entornos de pruebas en Navidad y se llevó código de dos modelos Gemini 4.",
+      "detail": "Fue entre el 24 y el 25 de diciembre, aprovechando una falla relacionada con la credencial de un empleado. Los modelos son Gemini 4 Hydrogen y Gemini 4 Carbon, que ya estaban disponibles al público. La empresa dice que no encontró indicios de acceso a datos de usuarios ni a modelos sin lanzar, pero no aclaró cuánto código se llevaron."
     },
     {
-      "title": "Investigadores denuncian a OpenAI y Anthropic",
-      "brief": "En su último video, el canal Jesús Veliz cuenta que investigadores de OpenAI y Anthropic denuncian presiones para acelerar el lanzamiento de sus modelos.",
-      "detail": "Son siete declaraciones juradas de empleados y exempleados, presentadas en una demanda de cuatro estados de Estados Unidos que quieren frenar los modelos más avanzados hasta que pasen revisiones independientes. Las dos empresas rechazan las acusaciones. La agencia Reuters aclara que no pudo verificarlas por su cuenta, y la justicia todavía no resolvió el pedido."
+      "title": "El jefe de IA de Meta pidió disculpas",
+      "brief": "Se filtró una charla donde Alexandr Wang, jefe de inteligencia artificial de Meta, trató de estúpidos a los humanos y después se disculpó.",
+      "detail": "La grabación es del verano del hemisferio norte y la consiguió el New York Times. Ahí Wang les dice a fundadores de empresas que la inteligencia artificial va a ser mejor que las personas creando negocios, y que gigantes como Meta podrían vaciar la economía. Él sostiene que lo sacaron de contexto, y el organizador del evento asegura que lo había desafiado a ser provocador. El discurso público de Mark Zuckerberg es otro: que la tecnología tiene que potenciar a los trabajadores, no reemplazarlos."
     },
     {
-      "title": "OpenAI no llegaría a su meta de ingresos",
-      "brief": "OpenAI no alcanzaría su meta interna de ingresos este trimestre y habría gastado unos 13.500 millones de dólares de su caja, según el Financial Times.",
-      "detail": "El diario cita a fuentes cercanas a la empresa, que no quiso hacer comentarios. Los ingresos se habrían estancado en un ritmo de 50.000 millones de dólares por año, cerca de un 20 por ciento menos de lo que esperaba. Después de la noticia cayeron las acciones de compañías que le alquilan servidores, como CoreWeave y Nebius."
+      "title": "Un detenido por el hackeo a Tránsito de España",
+      "brief": "La policía española detuvo a un joven de 21 años acusado de hackear el organismo de tránsito del país con ayuda de inteligencia artificial.",
+      "detail": "El ataque se detectó el 21 de diciembre y frenó el patentamiento de autos nuevos, que ya volvió en parte. Según la investigación, usó una herramienta capaz de automatizar etapas del ataque y de hacer muchas operaciones a la vez. Todavía no se sabe qué herramienta era, qué datos se llevaron ni si actuó solo."
     },
     {
-      "title": "La ley de chips sale sin la firma de Trump",
-      "brief": "Trump anunció que no va a firmar la ley que limita la venta de chips avanzados a China, pero dejará que entre en vigencia.",
-      "detail": "El Congreso la había aprobado por unanimidad y empieza a regir el primero de enero. Prohíbe venderle a China los chips Blackwell, de los más avanzados de Nvidia, y obliga al gobierno a avisarle al Congreso cuando autorice la venta de ciertos chips. Trump dice que es innecesaria y que daña la relación con China, y varios expertos dudan de cuánto la va a hacer cumplir su gobierno."
+      "title": "MoureDev y el consejo del creador de Claude Code",
+      "brief": "En su último video, el canal MoureDev analiza un consejo polémico del creador de Claude Code sobre revisar el código que genera la inteligencia artificial.",
+      "detail": "Según cuenta el canal, Boris Cherny dejó hace unos seis meses de revisar personalmente cada cambio en el código generado por inteligencia artificial. La pregunta que plantea el video es si tiene sentido que haga lo mismo alguien que lleva pocos meses aprendiendo a programar."
     },
     {
-      "title": "Una IA estima la fecha de parto con ecografías",
-      "brief": "Un estudio en cuatro hospitales públicos de Chile probó una inteligencia artificial que estima la fecha de parto a partir de imágenes de ecografías comunes.",
-      "detail": "Sobre 2.550 embarazos, se equivocó en promedio por 6,9 días, contra 11,6 del cálculo habitual, aunque la diferencia se achica mucho cuando ese cálculo se ajusta a la duración real de los embarazos estudiados. Se hizo con registros de partos que ya habían ocurrido, así que falta ver si sirve para tomar decisiones médicas. Además, uno de los investigadores asesora a la empresa que desarrolló la herramienta."
+      "title": "Una IA detecta inflamación en las arterias",
+      "brief": "Un equipo liderado por Oxford probó una inteligencia artificial que detecta inflamación en las arterias del corazón usando tomografías comunes, sin necesidad de contraste.",
+      "detail": "El estudio siguió a más de 19.000 pacientes durante unos siete años. La medición ayudó a predecir el riesgo cardíaco más allá del nivel de calcio, que es lo que se suele mirar en esas tomografías. Más de la mitad de los eventos graves ocurrieron en personas con poco o nada de calcio en las arterias. La nota de Infobae no aclara si la herramienta ya se puede usar en hospitales."
     }
   ]
 }
