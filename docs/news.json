@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-30",
-  "updated_at": "2026-12-30T08:53:59-03:00",
+  "date": "2026-12-31",
+  "updated_at": "2026-12-31T08:53:55-03:00",
   "items": [
     {
-      "title": "Le robaron a Google código de Gemini",
-      "brief": "Google confirmó que un atacante entró en uno de sus entornos de pruebas en Navidad y se llevó código de dos modelos Gemini 4.",
-      "detail": "Fue entre el 24 y el 25 de diciembre, aprovechando una falla relacionada con la credencial de un empleado. Los modelos son Gemini 4 Hydrogen y Gemini 4 Carbon, que ya estaban disponibles al público. La empresa dice que no encontró indicios de acceso a datos de usuarios ni a modelos sin lanzar, pero no aclaró cuánto código se llevaron."
+      "title": "SpaceX usó a Claude para entrenar a Grok",
+      "brief": "Según el New York Times, ingenieros de SpaceX usaron más de un año las respuestas de Claude, de Anthropic, para entrenar a Grok.",
+      "detail": "La técnica se llama destilación: un modelo aprende de las respuestas de otro, y las condiciones de Anthropic prohíben usarla para competir. El plan era juntar un millón de ejemplos de cómo programa Claude, pero se frenó en unos cien mil. Elon Musk reconoce que lo usaron, aunque dice que fue una cantidad minúscula y que el acceso lo cortó él, no Anthropic. También asegura que el conflicto ya se resolvió."
     },
     {
-      "title": "El jefe de IA de Meta pidió disculpas",
-      "brief": "Se filtró una charla donde Alexandr Wang, jefe de inteligencia artificial de Meta, trató de estúpidos a los humanos y después se disculpó.",
-      "detail": "La grabación es del verano del hemisferio norte y la consiguió el New York Times. Ahí Wang les dice a fundadores de empresas que la inteligencia artificial va a ser mejor que las personas creando negocios, y que gigantes como Meta podrían vaciar la economía. Él sostiene que lo sacaron de contexto, y el organizador del evento asegura que lo había desafiado a ser provocador. El discurso público de Mark Zuckerberg es otro: que la tecnología tiene que potenciar a los trabajadores, no reemplazarlos."
+      "title": "También intentaron hackear a Anthropic",
+      "brief": "Anthropic frenó intentos de hackeo casi al mismo tiempo que a Google le robaban código de Gemini, según una fuente citada por Reuters.",
+      "detail": "Esa fuente dice que no hay señales de que se hayan llevado código, datos de clientes ni modelos. Dario Amodei, el jefe de la empresa, admitió que en detectar y frenar estos ataques también influye la suerte. No está claro si detrás de los dos casos están los mismos atacantes. Mientras tanto, el Financial Times cuenta que el FBI investiga el robo a Google."
     },
     {
-      "title": "Un detenido por el hackeo a Tránsito de España",
-      "brief": "La policía española detuvo a un joven de 21 años acusado de hackear el organismo de tránsito del país con ayuda de inteligencia artificial.",
-      "detail": "El ataque se detectó el 21 de diciembre y frenó el patentamiento de autos nuevos, que ya volvió en parte. Según la investigación, usó una herramienta capaz de automatizar etapas del ataque y de hacer muchas operaciones a la vez. Todavía no se sabe qué herramienta era, qué datos se llevaron ni si actuó solo."
+      "title": "Una IA encontró estudios científicos sospechosos",
+      "brief": "El organismo que financia la investigación médica en Estados Unidos va a derivar las sospechas de fraude que surjan de auditorías hechas con inteligencia artificial.",
+      "detail": "Dos grupos externos revisaron estudios publicados y marcaron unos 750 artículos con números que parecen generados por computadora. Eso no prueba que haya habido trampa, porque puede tratarse de datos provisorios o simulaciones mal explicadas. Los propios especialistas avisan que hay falsos positivos y que falta gente para verificar cada caso."
     },
     {
-      "title": "MoureDev y el consejo del creador de Claude Code",
-      "brief": "En su último video, el canal MoureDev analiza un consejo polémico del creador de Claude Code sobre revisar el código que genera la inteligencia artificial.",
-      "detail": "Según cuenta el canal, Boris Cherny dejó hace unos seis meses de revisar personalmente cada cambio en el código generado por inteligencia artificial. La pregunta que plantea el video es si tiene sentido que haga lo mismo alguien que lleva pocos meses aprendiendo a programar."
+      "title": "El inversor de La gran apuesta y la burbuja",
+      "brief": "En su último video, el canal The Diary Of A CEO Clips entrevista a Steve Eisman, que compara el auge actual con la burbuja puntocom.",
+      "detail": "Eisman se hizo conocido por apostar contra el mercado inmobiliario antes de la crisis de 2008, la historia que cuenta La gran apuesta. Según la descripción del video, cree que buena parte del auge depende de apenas dos empresas. También explica cómo la caída de una sola podría empujar a Estados Unidos a una recesión."
     },
     {
-      "title": "Una IA detecta inflamación en las arterias",
-      "brief": "Un equipo liderado por Oxford probó una inteligencia artificial que detecta inflamación en las arterias del corazón usando tomografías comunes, sin necesidad de contraste.",
-      "detail": "El estudio siguió a más de 19.000 pacientes durante unos siete años. La medición ayudó a predecir el riesgo cardíaco más allá del nivel de calcio, que es lo que se suele mirar en esas tomografías. Más de la mitad de los eventos graves ocurrieron en personas con poco o nada de calcio en las arterias. La nota de Infobae no aclara si la herramienta ya se puede usar en hospitales."
+      "title": "ByteDance crea mundos 3D interactivos",
+      "brief": "ByteDance, la empresa dueña de TikTok, presentó SeedWorld, una inteligencia artificial que genera mundos en tres dimensiones donde podés moverte y manejar los objetos.",
+      "detail": "Arma los escenarios a partir de un texto, una imagen, un video o un boceto, y les suma física y sonido. También sirve para entrenar robots en tareas simuladas, como preparar café. Por ahora es una vista previa por invitación para empresas, sin precio ni fecha de apertura general. Los resultados los mostró la propia compañía y todavía no hay pruebas independientes."
     }
   ]
 }
