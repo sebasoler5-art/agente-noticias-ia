@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-31",
-  "updated_at": "2026-12-31T08:53:55-03:00",
+  "date": "2027-01-01",
+  "updated_at": "2027-01-01T08:53:32-03:00",
   "items": [
     {
-      "title": "SpaceX usó a Claude para entrenar a Grok",
-      "brief": "Según el New York Times, ingenieros de SpaceX usaron más de un año las respuestas de Claude, de Anthropic, para entrenar a Grok.",
-      "detail": "La técnica se llama destilación: un modelo aprende de las respuestas de otro, y las condiciones de Anthropic prohíben usarla para competir. El plan era juntar un millón de ejemplos de cómo programa Claude, pero se frenó en unos cien mil. Elon Musk reconoce que lo usaron, aunque dice que fue una cantidad minúscula y que el acceso lo cortó él, no Anthropic. También asegura que el conflicto ya se resolvió."
+      "title": "Anthropic mandó títulos de chats a otra empresa",
+      "brief": "Anthropic reconoció que durante unos dos años y medio le mandó sin querer títulos de chats de Claude a Sift, una empresa que detecta fraudes.",
+      "detail": "Los títulos suelen ser resúmenes automáticos, pero a veces repiten textual lo que escribió el usuario. Lo destapó un investigador, y la empresa dice que Sift está borrando los datos y que no los usó para entrenar sus modelos. Aparte, dos usuarios la demandaron por otro programa que revisaba datos de la computadora desde Claude Desktop. Anthropic admitió que esa prueba juntaba más información de la necesaria, aunque niega que haya leído conversaciones."
     },
     {
-      "title": "También intentaron hackear a Anthropic",
-      "brief": "Anthropic frenó intentos de hackeo casi al mismo tiempo que a Google le robaban código de Gemini, según una fuente citada por Reuters.",
-      "detail": "Esa fuente dice que no hay señales de que se hayan llevado código, datos de clientes ni modelos. Dario Amodei, el jefe de la empresa, admitió que en detectar y frenar estos ataques también influye la suerte. No está claro si detrás de los dos casos están los mismos atacantes. Mientras tanto, el Financial Times cuenta que el FBI investiga el robo a Google."
+      "title": "Codex mandaba código aunque dijeras que no",
+      "brief": "OpenAI apagó una función de Codex, su asistente de programación, que enviaba cambios de código a sus servidores aunque el usuario hubiera desactivado la analítica.",
+      "detail": "Un desarrollador lo demostró con archivos de prueba, que viajaron con claves falsas incluidas. Según OpenAI fue un error introducido en junio, y ya está borrando lo que recibió. También asegura que no entrena modelos con datos de quienes desactivaron esa opción. No dijo cuánta gente fue afectada, y avisó que no va a poder informarle a cada uno qué se juntó."
     },
     {
-      "title": "Una IA encontró estudios científicos sospechosos",
-      "brief": "El organismo que financia la investigación médica en Estados Unidos va a derivar las sospechas de fraude que surjan de auditorías hechas con inteligencia artificial.",
-      "detail": "Dos grupos externos revisaron estudios publicados y marcaron unos 750 artículos con números que parecen generados por computadora. Eso no prueba que haya habido trampa, porque puede tratarse de datos provisorios o simulaciones mal explicadas. Los propios especialistas avisan que hay falsos positivos y que falta gente para verificar cada caso."
+      "title": "Salió Grok 5, pero en beta cerrada",
+      "brief": "La empresa de inteligencia artificial de Elon Musk presentó Grok 5, un modelo pensado para programar, hacer ingeniería y resolver trabajo de oficina.",
+      "detail": "Por ahora es una beta: hay que anotarse y esperar que te acepten, y todavía no hay fecha para el lanzamiento general. El precio de lista para desarrolladores es de dos dólares por millón de tokens de entrada y seis por millón de salida, a mitad de precio durante la beta. Los tokens son los pedacitos de texto que procesa el modelo."
     },
     {
-      "title": "El inversor de La gran apuesta y la burbuja",
-      "brief": "En su último video, el canal The Diary Of A CEO Clips entrevista a Steve Eisman, que compara el auge actual con la burbuja puntocom.",
-      "detail": "Eisman se hizo conocido por apostar contra el mercado inmobiliario antes de la crisis de 2008, la historia que cuenta La gran apuesta. Según la descripción del video, cree que buena parte del auge depende de apenas dos empresas. También explica cómo la caída de una sola podría empujar a Estados Unidos a una recesión."
+      "title": "China prepara su gran ley de inteligencia artificial",
+      "brief": "China empezó a discutir un borrador de ley general de inteligencia artificial, con 81 artículos que buscan impulsar la industria y a la vez controlarla.",
+      "detail": "La propuesta clasifica los sistemas por niveles, parecido a lo que hace Europa, y les exige más a los más delicados. Hasta ahora el país tenía normas sueltas, por ejemplo para etiquetar contenido generado o para los chatbots. Falta definir qué obligaciones concretas y qué sanciones va a haber, y no hay fecha de aprobación."
     },
     {
-      "title": "ByteDance crea mundos 3D interactivos",
-      "brief": "ByteDance, la empresa dueña de TikTok, presentó SeedWorld, una inteligencia artificial que genera mundos en tres dimensiones donde podés moverte y manejar los objetos.",
-      "detail": "Arma los escenarios a partir de un texto, una imagen, un video o un boceto, y les suma física y sonido. También sirve para entrenar robots en tareas simuladas, como preparar café. Por ahora es una vista previa por invitación para empresas, sin precio ni fecha de apertura general. Los resultados los mostró la propia compañía y todavía no hay pruebas independientes."
+      "title": "Revisar o no el código que escribe la IA",
+      "brief": "En su último video, el canal MoureDev analiza un consejo polémico de Boris Cherny, el creador de Claude Code, sobre revisar el código generado.",
+      "detail": "Cherny contó que hace unos seis meses dejó de revisar personalmente cada cambio que escribe la inteligencia artificial. El video se pregunta si tiene sentido que haga lo mismo alguien que lleva pocos meses aprendiendo a programar."
     }
   ]
 }
